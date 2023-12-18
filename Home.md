@@ -4,7 +4,7 @@ En esta wiki se ubicará lo necesario para las pruebas del TERCER ejercicio.
 Ejercicio desarrollado por : `Jesús García-Peñuela Molina-Prados` `Alejandro Galán Moreno`
 
 # Enunciado del Ejercicio
-**ET.02.00 Problema Segundo Trabajo Teórico**
+** ET.02.00 Problema Segundo Trabajo Teórico**
 
 En este ejercicio, se pide que, en parejas, realicéis el testing correspondiente a cada uno de los tres
 problemas propuestos al final de este documento.
@@ -27,7 +27,7 @@ alcanzar cobertura MC/DC.
 9) Comente los resultados del número de los casos de pruebas conseguidos en los apartados 4, 5 y
 6 ¿qué podría decirse de la cobertura alcanzada?
 
-**ET.02.01 Aspectos generales**
+** ET.02.01 Aspectos generales**
 
 En los siguientes problemas (todos de dificultad similar) se trata de desarrollar una aplicación con al
 menos tres clases (la que tenga el main y otra que contenga al menos el método o los métodos que se
@@ -46,7 +46,7 @@ de los aspectos. No obstante, deben presentarse los ejercicios teóricos y de la
 usando los mecanismos correspondientes y además solo una entrega por cada equipo en los datos
 casos.
 
-**ET.02.04 Tercer Problema**
+** ET.02.04 Tercer Problema**
 
 Escriba y pruebe los métodos necesarios para calcular la fuerza de atracción gravitatoria de dos
 cuerpos. Tenga en cuenta, además de las consiguientes consideraciones semánticas del
