@@ -3,6 +3,19 @@ En esta wiki se ubicará lo necesario para las pruebas del TERCER ejercicio.
 
 Ejercicio desarrollado por : `Jesús García-Peñuela Molina-Prados` `Alejandro Galán Moreno`
 
+## *ET.02.04 Tercer Problema*
+
+Escriba y pruebe los métodos necesarios para calcular la fuerza de atracción gravitatoria de dos
+cuerpos. Tenga en cuenta, además de las consiguientes consideraciones semánticas del
+problema, tenga en cuanta también las siguientes:
+
+* La interfaz de usuario será en línea de comando. Se tienen que desarrollar clases con
+métodos específicos para leer de teclado y escribir en pantalla cadenas y números.
+* Utilice excepciones en aquellos puntos del programa donde sea necesario controlar el
+flujo del programa.
+* No acople las clases de dominio con interfaz de usuario (p.ej. no genere salidas por
+pantalla en las clases de la lógica de dominio).
+
 # Enunciado del Ejercicio
 ## *ET.02.00 Problema Segundo Trabajo Teórico*
 
@@ -26,16 +39,3 @@ alcanzar cobertura de decisiones
 alcanzar cobertura MC/DC.
 9) Comente los resultados del número de los casos de pruebas conseguidos en los apartados 4, 5 y
 6 ¿qué podría decirse de la cobertura alcanzada?
-
-## *ET.02.04 Tercer Problema*
-
-Escriba y pruebe los métodos necesarios para calcular la fuerza de atracción gravitatoria de dos
-cuerpos. Tenga en cuenta, además de las consiguientes consideraciones semánticas del
-problema, tenga en cuanta también las siguientes:
-
-* La interfaz de usuario será en línea de comando. Se tienen que desarrollar clases con
-métodos específicos para leer de teclado y escribir en pantalla cadenas y números.
-* Utilice excepciones en aquellos puntos del programa donde sea necesario controlar el
-flujo del programa.
-* No acople las clases de dominio con interfaz de usuario (p.ej. no genere salidas por
-pantalla en las clases de la lógica de dominio).
